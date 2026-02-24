@@ -1,0 +1,7 @@
+Nombre : andry
+Apellidos : lopez
+Edad : 19
+Telefono : 9613862111
+Estatura : 1.62
+Genero : Masculino
+
